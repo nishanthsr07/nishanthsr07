@@ -10,6 +10,7 @@ Building secure digital experiences through code, creativity and continuous lear
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nishanth-s-r-9b333a335)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/nishanthsr07)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/itz__nishu_18_/)
 
 </div>
 
@@ -23,8 +24,8 @@ I enjoy exploring the intersection of cybersecurity, software engineering and ar
 
 - 🎓 B.E. Computer Science & Engineering (Cybersecurity)
 - 🔐 Exploring ethical hacking and web application security
-- 💻 Developing full-stack web applications
-- 🤖 Experimenting with AI-powered solutions
+- 💻 Developing full-stack web and mobile applications
+- 🤖 Experimenting with AI-powered solutions and multi-agent systems
 - 🚀 Participating in hackathons and technical projects
 - 📚 Learning something new every day
 
@@ -35,8 +36,8 @@ I enjoy exploring the intersection of cybersecurity, software engineering and ar
 | Area | Focus |
 |---|---|
 | Primary Interest | Cybersecurity |
-| Development | Full-Stack Web Development |
-| Programming | Python, Java, JavaScript |
+| Development | Full-Stack & Mobile App Development |
+| Programming | Python, Java, JavaScript, TypeScript |
 | Backend | Node.js, Express.js, FastAPI |
 | Frontend | React.js, Next.js, Tailwind CSS |
 | Database | PostgreSQL, Supabase |
@@ -46,21 +47,31 @@ I enjoy exploring the intersection of cybersecurity, software engineering and ar
 
 ## 🚀 Featured Projects
 
-### 🔐 Exposure Check OSINT
+### 🔐 [Exposure Check OSINT](https://github.com/nishanthsr07/Exposure-Check-OSINT)
 
 An AI-powered digital exposure detection platform focused on identifying potential security exposures using authorized intelligence sources.
 
 **Technologies:** Next.js, TypeScript, Tailwind CSS, Python
 
-[![Repository](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github)](https://github.com/nishanthsr07/Exposure-Check-OSINT)
+### 🔄 [SyncFlow AI](https://github.com/nishanthsr07/syncflow-ai)
 
-### 🌾 AgriConnect AI
+A human-steerable AI agent collaboration platform. It brings together a multi-agent workflow with planning, research, verification and reporting, while allowing users to pause, redirect and review the process.
 
-An AI-powered agricultural solution designed to help farmers explore market information and make informed produce-selling decisions.
+**Technologies:** Next.js, TypeScript, Tailwind CSS, React Flow, FastAPI, SQLAlchemy
+
+### 🗣️ [ThinkSpeak AI](https://github.com/nishanthsr07/ThinkSpeakAI)
+
+An accessible AI-powered communication assistant prototype with picture-based communication, message building, text-to-speech and typed conversation features.
+
+**Technologies:** Expo, React Native, JavaScript / TypeScript
+
+### 🌾 [AgriConnect AI](https://github.com/nishanthsr07)
+
+An AI-powered agricultural project concept designed to help farmers explore market information and make informed produce-selling decisions.
 
 ### 🏙️ Citizen – Civic Grievance Platform
 
-A civic technology concept focused on helping citizens report public infrastructure issues and track complaint resolution.
+A civic technology project concept focused on helping citizens report public infrastructure issues and track complaint resolution.
 
 ---
 
@@ -104,7 +115,7 @@ A civic technology concept focused on helping citizens report public infrastruct
 
 ---
 
-## 🐍 Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
@@ -117,9 +128,9 @@ A civic technology concept focused on helping citizens report public infrastruct
 ## 🎯 Current Focus
 
 - Strengthening cybersecurity fundamentals
-- Learning web application penetration testing in authorized labs
-- Building full-stack applications
-- Exploring AI integration and automation
+- Learning web application security in authorized labs
+- Building full-stack and mobile applications
+- Exploring AI integration and multi-agent automation
 - Improving problem-solving and development skills
 
 ---
@@ -133,6 +144,8 @@ I'm always interested in learning, collaborating and building meaningful technol
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nishanth%20S%20R-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nishanth-s-r-9b333a335)
 
 [![GitHub](https://img.shields.io/badge/GitHub-nishanthsr07-181717?style=for-the-badge&logo=github)](https://github.com/nishanthsr07)
+
+[![Instagram](https://img.shields.io/badge/Instagram-itz__nishu__18__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/itz__nishu_18_/)
 
 **"Think securely. Build intelligently. Keep innovating."**
 
