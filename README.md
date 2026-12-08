@@ -2,13 +2,15 @@
 <!--                  PROFILE BANNER                       -->
 <!-- ===================================================== -->
 
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:EF93C4,50:F8BBD0,100:FF69B4&text=Nishanth%20S%20R&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn&v=2"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:EF93C4,50:F8BBD0,100:FF69B4&text=Nishanth%20S%20R&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn&v=2"/>
-    <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:EF93C4,50:F8BBD0,100:FF69B4&text=Nishanth%20S%20R&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn&v=2" width="100%" alt="Profile Banner"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFB6D9,50:FF69B4,100:DB2777&text=Nishanth%20S%20R&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn&v=3"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFB6D9,50:FF69B4,100:DB2777&text=Nishanth%20S%20R&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn&v=3"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFB6D9,50:FF69B4,100:DB2777&text=Nishanth%20S%20R&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn&v=3" width="100%" alt="Profile Banner"/>
   </picture>
 </p>
+
 
 <!-- ===================================================== -->
 <!--                    INTRODUCTION                       -->
