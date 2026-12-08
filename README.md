@@ -1,152 +1,255 @@
-<!-- PROFILE HEADER -->
+<!-- ===================================================== -->
+<!--                  PROFILE BANNER                       -->
+<!-- ===================================================== -->
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:EF93C4,100:FF69B4&text=Nishanth%20S%20R&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,100:EF93C4&text=Nishanth%20S%20R&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:EF93C4,100:FF69B4&text=Nishanth%20S%20R&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Profile Banner"/>
+  </picture>
+</p>
 
-# NISHANTH S R
+<!-- ===================================================== -->
+<!--                    INTRODUCTION                       -->
+<!-- ===================================================== -->
 
-### Cybersecurity Student | Full-Stack Developer | AI Enthusiast
+<h1 align="center">Hey there, I'm Nishanth S R 👋</h1>
 
-Building secure digital experiences through code, creativity and continuous learning.
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast+%F0%9F%94%90;Full+Stack+Developer+%F0%9F%92%BB;AI+%26+Automation+Explorer+%F0%9F%A4%96;Hackathon+Participant+%F0%9F%9A%80;Always+Learning+Something+New+%E2%9C%A8" alt="Typing SVG"/>
+</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nishanth-s-r-9b333a335)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/nishanthsr07)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/itz__nishu_18_/)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Computer Science and Engineering student specializing in **Cybersecurity**, interested in developing secure, scalable and intelligent applications.
-
-I enjoy exploring the intersection of cybersecurity, software engineering and artificial intelligence.
-
-- 🎓 B.E. Computer Science & Engineering (Cybersecurity)
-- 🔐 Exploring ethical hacking and web application security
-- 💻 Developing full-stack web and mobile applications
-- 🤖 Experimenting with AI-powered solutions and multi-agent systems
-- 🚀 Participating in hackathons and technical projects
-- 📚 Learning something new every day
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nishanthsr07&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/nishanthsr07?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=1a1b27" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/github/stars/nishanthsr07?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=1a1b27" alt="GitHub Stars"/>
+</p>
 
 ---
 
-## ⚡ Developer Snapshot
+<!-- ===================================================== -->
+<!--                      ABOUT ME                         -->
+<!-- ===================================================== -->
 
-| Area | Focus |
-|---|---|
-| Primary Interest | Cybersecurity |
-| Development | Full-Stack & Mobile App Development |
-| Programming | Python, Java, JavaScript, TypeScript |
-| Backend | Node.js, Express.js, FastAPI |
-| Frontend | React.js, Next.js, Tailwind CSS |
-| Database | PostgreSQL, Supabase |
-| Environment | Windows, Linux, Kali Linux |
+<h2 align="center">🌸 About Me</h2>
 
----
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-## 🚀 Featured Projects
+### Hi, I'm Nishanth! 
 
-### 🔐 [Exposure Check OSINT](https://github.com/nishanthsr07/Exposure-Check-OSINT)
+- 🎓 B.E. Computer Science Engineering student specializing in **Cybersecurity**.
+- 🔐 Passionate about cybersecurity and ethical hacking.
+- 💻 Interested in full-stack web development.
+- 🤖 Exploring Artificial Intelligence and AI-powered applications.
+- 🚀 Building real-world projects and participating in hackathons.
+- 🌱 Currently improving my development and security skills.
+- 🎯 Goal: Build innovative, secure, and impactful technology.
+- ⚡ Fun fact: I enjoy solving Rubik's cubes!
 
-An AI-powered digital exposure detection platform focused on identifying potential security exposures using authorized intelligence sources.
+**My Philosophy:**
 
-**Technologies:** Next.js, TypeScript, Tailwind CSS, Python
+> Learn continuously, build fearlessly, and make technology meaningful.
 
-### 🔄 [SyncFlow AI](https://github.com/nishanthsr07/syncflow-ai)
+</td>
 
-A human-steerable AI agent collaboration platform. It brings together a multi-agent workflow with planning, research, verification and reporting, while allowing users to pause, redirect and review the process.
+<td width="35%" align="center" valign="middle">
 
-**Technologies:** Next.js, TypeScript, Tailwind CSS, React Flow, FastAPI, SQLAlchemy
-
-### 🗣️ [ThinkSpeak AI](https://github.com/nishanthsr07/ThinkSpeakAI)
-
-An accessible AI-powered communication assistant prototype with picture-based communication, message building, text-to-speech and typed conversation features.
-
-**Technologies:** Expo, React Native, JavaScript / TypeScript
-
-### 🌾 [AgriConnect AI](https://github.com/nishanthsr07)
-
-An AI-powered agricultural project concept designed to help farmers explore market information and make informed produce-selling decisions.
-
-### 🏙️ Citizen – Civic Grievance Platform
-
-A civic technology project concept focused on helping citizens report public infrastructure issues and track complaint resolution.
-
----
-
-## 🛠️ Technical Arsenal
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts" />
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,supabase" />
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,kali,docker" />
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nishanthsr07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishanthsr07&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github.com/nishanthsr07.png" width="200" alt="Nishanth GitHub Avatar" style="border-radius:50%;"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=nishanthsr07&theme=tokyonight&hide_border=true" />
+**Nishanth S R**
 
-</div>
+Cybersecurity Enthusiast
 
----
+📍 Bengaluru, India
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nishanthsr07&theme=tokyo-night&hide_border=true" />
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎯 Current Focus
+<!-- ===================================================== -->
+<!--                     TECH STACK                        -->
+<!-- ===================================================== -->
 
-- Strengthening cybersecurity fundamentals
-- Learning web application security in authorized labs
-- Building full-stack and mobile applications
-- Exploring AI integration and multi-agent automation
-- Improving problem-solving and development skills
+<h2 align="center">💻 Tech Stack & Tools</h2>
+
+<p align="center">
+  <b>Languages</b>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark" alt="Programming Languages"/>
+</p>
+
+<p align="center">
+  <b>Frontend Development</b>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend Technologies"/>
+</p>
+
+<p align="center">
+  <b>Backend Development</b>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Backend Technologies"/>
+</p>
+
+<p align="center">
+  <b>Database & Cloud</b>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase,redis&theme=dark" alt="Database and Cloud"/>
+</p>
+
+<p align="center">
+  <b>Tools & Platforms</b>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,kali,docker,vercel&theme=dark" alt="Development Tools"/>
+</p>
 
 ---
 
-## 🤝 Let's Connect
+<!-- ===================================================== -->
+<!--                     GITHUB STATS                      -->
+<!-- ===================================================== -->
 
-<div align="center">
+<h2 align="center">📊 GitHub Statistics</h2>
 
-I'm always interested in learning, collaborating and building meaningful technology projects.
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nishanthsr07&show_icons=true&count_private=true&hide_border=true&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishanthsr07&layout=compact&hide_border=true&title_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nishanth%20S%20R-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nishanth-s-r-9b333a335)
+<h3 align="center">🔥 GitHub Contribution Streak</h3>
 
-[![GitHub](https://img.shields.io/badge/GitHub-nishanthsr07-181717?style=for-the-badge&logo=github)](https://github.com/nishanthsr07)
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=nishanthsr07&theme=rose&hide_border=true&background=0D1117&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0" alt="GitHub Streak"/>
+</p>
 
-[![Instagram](https://img.shields.io/badge/Instagram-itz__nishu__18__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/itz__nishu_18_/)
+<h3 align="center">📈 Contribution Activity</h3>
 
-**"Think securely. Build intelligently. Keep innovating."**
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nishanthsr07&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="Contribution Graph"/>
+</p>
 
-</div>
+---
+
+<!-- ===================================================== -->
+<!--                  CONTRIBUTION SNAKE                   -->
+<!-- ===================================================== -->
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nishanthsr07/nishanthsr07/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+</p>
+
+<!--
+To enable the contribution snake animation:
+
+1. Create a GitHub Actions workflow:
+   .github/workflows/snake.yml
+
+2. Add the following workflow:
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Deploy Snake
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+3. Commit and push the workflow.
+4. Go to Actions and run the workflow.
+5. Enable GitHub Actions permissions if required.
+-->
+
+---
+
+<!-- ===================================================== -->
+<!--                     CONNECT WITH ME                   -->
+<!-- ===================================================== -->
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nishanth-s-r-9b333a335">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://x.com/YOUR_X_USERNAME">
+    <img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+  </a>
+  <a href="https://www.instagram.com/itz__nishu_18_/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
+    <img src="https://img.shields.io/badge/TikTok-Follow-black?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+  </a>
+  <a href="https://www.youtube.com/@YOUR_YOUTUBE_CHANNEL">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  </a>
+  <a href="mailto:nishanthsr742007@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+<p align="center">
+  💌 Feel free to connect with me for collaborations, projects, and opportunities!
+</p>
+
+---
+
+<!-- ===================================================== -->
+<!--                       QUOTE                           -->
+<!-- ===================================================== -->
+
+<h2 align="center">✨ Developer's Mindset</h2>
+
+<p align="center">
+  <i>"Great things are built one line of code at a time."</i>
+</p>
+
+<p align="center">
+  <b>Keep Learning. Keep Building. Keep Exploring. 🚀</b>
+</p>
+
+---
+
+<!-- ===================================================== -->
+<!--                       FOOTER                           -->
+<!-- ===================================================== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=twinkling" width="100%" alt="Pink Footer"/>
+</p>
+
+<p align="center">
+  <b>Thanks for visiting my GitHub profile! 💗</b>
+  <br/>
+  <i>Made with passion by Nishanth S R</i>
+</p>
