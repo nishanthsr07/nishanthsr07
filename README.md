@@ -130,7 +130,7 @@ Cybersecurity Enthusiast
 <h3 align="center">📈 Contribution Activity</h3>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nishanthsr07&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="Contribution Graph"/>
+  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nishanthsr07&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="Contribution Graph"/>
 </p>
 
 ---
