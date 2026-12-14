@@ -124,13 +124,13 @@ Cybersecurity Enthusiast
 <h3 align="center">🔥 GitHub Contribution Streak</h3>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=nishanthsr07&theme=rose&hide_border=true&background=0D1117&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0" alt="GitHub Streak"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=nishanthsr742007&theme=rose&hide_border=true&background=0D1117&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0" alt="GitHub Streak"/>
 </p>
 
 <h3 align="center">📈 Contribution Activity</h3>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nishanthsr07&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="Contribution Graph"/>
+  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nishanthsr742007&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="Contribution Graph"/>
 </p>
 
 ---
