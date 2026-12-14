@@ -55,7 +55,7 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/nishanthsr07.png" width="200" alt="Nishanth GitHub Avatar" style="border-radius:50%;"/>
+<img src="https://github.com/nishanthsr742007.png" width="200" alt="Nishanth GitHub Avatar" style="border-radius:50%;"/>
 
 <br/>
 
